@@ -3519,7 +3519,6 @@ PRODUCT_PACKAGES += \
     sensors.moto \
     sensors.ssc \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
-    EuiccPartnerApp \
     EuiccGoogle \
     HotwordEnrollmentOKGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
